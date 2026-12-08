@@ -1,0 +1,16 @@
+/* empointage - time clock (GPL v3) */
+.empointage-card { padding: 14px 18px; border: 1px solid #ddd; border-radius: 6px; max-width: 720px; background: var(--colorbacklinepair1, #fff); }
+.empointage-clock { font-size: 1.2em; margin-bottom: 6px; }
+.empointage-now { font-weight: bold; font-size: 1.3em; }
+.empointage-state { margin: 6px 0 12px 0; }
+.empointage-buttons { margin: 8px 0; }
+.empointage-btn { font-size: 1.1em; padding: 10px 18px !important; margin: 4px 6px 4px 0 !important; }
+.empointage-btn-in { background: #2e7d32 !important; color: #fff !important; }
+.empointage-btn-out { background: #c62828 !important; color: #fff !important; }
+.empointage-btn-break_start, .empointage-btn-break_end { background: #ef8f00 !important; color: #fff !important; }
+.empointage-note { margin: 6px 0; }
+.empointage-widget .empointage-btn { font-size: 1em; padding: 6px 12px !important; }
+.empointage-punch { display: inline-block; white-space: nowrap; }
+.empointage-cancelled, .empointage-replaced, tr.empointage-inactive td { text-decoration: line-through; opacity: 0.6; }
+.empointage-corrected { font-style: italic; }
+tr.empointage-weekend td { opacity: 0.75; }
